@@ -42,5 +42,5 @@ This software is provided "as is," without warranty of any kind. Use at your own
 
 ---
 **Author:** Harry Neufeld  
-**Repository:** [GitHub](https://github.com/harryneufeld/Google-Photos-Takout-Converter)
+**Repository:** [GitHub](https://github.com/harryneufeld/Google-Photos-Takeout-Converter)
 
