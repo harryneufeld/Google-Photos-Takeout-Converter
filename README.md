@@ -10,7 +10,7 @@ This tool processes media files exported from **Google Photos Takeout** and rest
 
 ## Usage
 ### Download the Binary (Windows)
-1. Download the latest release from the [Releases](https://github.com/harryneufeld/Google-Photos-Takout-Converter/releases) page.
+1. Download the latest release from the [Releases](https://github.com/harryneufeld/Google-Photos-Takeout-Converter/releases) page.
 2. Run the exe
 3. When prompted, **enter the takeout-directory** where your (extracted) Google Takeout export is located. Make sure you merged all multiple Takeout folders into one big.
 6. The tool will scan all subfolders and process images (`.jpg`, `.png`) and videos (`.mp4`, `.mov`, `.avi`, `.mkv`).
@@ -42,5 +42,5 @@ This software is provided "as is," without warranty of any kind. Use at your own
 
 ---
 **Author:** Harry Neufeld  
-**Repository:** [GitHub](https://github.com/harryneufeld/Google-Photos-Takout-Converter)
+**Repository:** [GitHub](https://github.com/harryneufeld/Google-Photos-Takeout-Converter)
 
